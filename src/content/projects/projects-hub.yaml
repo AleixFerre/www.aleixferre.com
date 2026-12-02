@@ -1,0 +1,23 @@
+order: 3
+name: Projects Hub
+description: 'A single home for all my web experiments, tools and toys, all playable in the browser. From p5.js simulations like the Lorenz Attractor, the Three Body Problem or a sand simulator, to full apps like a Gantt chart editor, a real-time multiplayer song guessing game and my Advent of Code visualizer.'
+url: https://projects.aleixferre.com/
+logo: ../../assets/projects/projects-hub/projects-hub.webp
+background: ../../assets/projects/projects-hub/projects-hub_bg.webp
+screenshots:
+  - ../../assets/projects/projects-hub/projects-hub-1.webp
+  - ../../assets/projects/projects-hub/projects-hub-2.webp
+details:
+  Main Focus: Gather every web experiment I have built in one place, all playable online.
+  Notable Features: Built from my GitHub repositories and refreshed every day, with search, sorting by creation date, thumbnails and a link to the source code of each project.
+  Notable Projects: Advent of Code 2026, Gantt Editor Online, Adivina la canción, Three Body Problem, p5 Raytracing, Lorenz Attractor, New Tab.
+  Technologies Used: TypeScript, JavaScript, p5.js, HTML, SCSS, GitHub API, Git.
+goodForYouIf:
+  - You like small interactive experiments and visual simulations.
+  - You want to try useful browser tools with no sign-up.
+  - You want to see how my web development evolved from 2020 until today.
+whatILearned:
+  - How to turn many small side projects into a single, browsable collection.
+  - How to generate a site automatically from GitHub repository data.
+  - How to keep dozens of web projects deployed and live over the years.
+startedAt: 2020-07-01
