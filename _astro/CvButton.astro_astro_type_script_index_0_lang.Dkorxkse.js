@@ -1,0 +1,1 @@
+import{t as e}from"./dist.B-gbkyO4.js";customElements.get(`lord-icon`)||e(),document.querySelectorAll(`.cv-button`).forEach(e=>{let t=e.querySelector(`lord-icon`);e.addEventListener(`mouseenter`,()=>t?.playerInstance?.playFromStart())});

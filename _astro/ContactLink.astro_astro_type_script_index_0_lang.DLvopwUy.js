@@ -1,0 +1,1 @@
+import{t as e}from"./dist.B-gbkyO4.js";customElements.get(`lord-icon`)||e();
