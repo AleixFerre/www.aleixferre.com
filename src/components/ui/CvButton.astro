@@ -1,0 +1,80 @@
+---
+import type { HTMLAttributes } from 'astro/types';
+import { SITE } from '../../data/site';
+
+interface Props extends HTMLAttributes<'a'> {
+  label?: string;
+}
+
+const { label = 'Download CV', class: className, ...rest } = Astro.props;
+---
+
+<a
+  class:list={['cv-button', className]}
+  href={SITE.cv}
+  target="_blank"
+  rel="noopener"
+  download="Aleix_Ferre_CV.pdf"
+  {...rest}
+>
+  <lord-icon trigger="in" src="/assets/contact/cv.json" stroke="bold" state="in-reveal" class="icon"></lord-icon>
+  <span class="label">{label}</span>
+</a>
+
+<script>
+  import { defineElement } from '@lordicon/element';
+
+  if (!customElements.get('lord-icon')) defineElement();
+
+  type LordIcon = HTMLElement & { playerInstance?: { playFromStart(): void } };
+
+  document.querySelectorAll<HTMLAnchorElement>('.cv-button').forEach((button) => {
+    const icon = button.querySelector<LordIcon>('lord-icon');
+    button.addEventListener('mouseenter', () => icon?.playerInstance?.playFromStart());
+  });
+</script>
+
+<style lang="scss">
+  .cv-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 16px 6px 8px;
+    border-radius: var(--radius-pill);
+    background: rgba(16, 18, 26, 0.7);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(6px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+    color: white;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    text-decoration: none;
+    cursor: pointer;
+    transition:
+      background-color var(--duration-base) ease,
+      border-color var(--duration-base) ease,
+      transform var(--duration-base) ease;
+
+    &:hover,
+    &:focus-visible {
+      background: rgba(16, 18, 26, 0.9);
+      border-color: rgba(255, 255, 255, 0.4);
+    }
+
+    @include motion-safe {
+      &:hover {
+        transform: translateY(-2px);
+      }
+    }
+  }
+
+  .icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .label {
+    font-size: 0.95rem;
+    text-wrap-mode: nowrap;
+  }
+</style>

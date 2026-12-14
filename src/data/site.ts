@@ -8,6 +8,7 @@ export const SITE = {
   image: '/assets/profile/promo.webp',
   analyticsKey: 'fPJUOKILanfySrwwfD8iPA',
   email: 'afj.99@hotmail.com',
+  cv: '/assets/contact/cv.pdf',
   social: {
     github: 'https://github.com/AleixFerre',
     itchio: 'https://aleixferre.itch.io/',

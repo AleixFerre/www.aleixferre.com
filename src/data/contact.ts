@@ -8,7 +8,7 @@ export interface ContactLink {
 }
 
 export const CONTACT_LINKS: ContactLink[] = [
-  { label: 'Download CV', href: '/assets/contact/cv.pdf', icon: '/assets/contact/cv.json', wide: true },
+  { label: 'Download CV', href: SITE.cv, icon: '/assets/contact/cv.json', wide: true },
   { label: 'Github', href: SITE.social.github, icon: '/assets/contact/github.json' },
   { label: 'Itch.io', href: SITE.social.itchio, icon: '/assets/contact/itchio.json' },
   { label: 'LinkedIn', href: SITE.social.linkedin, icon: '/assets/contact/linkedin.json' },

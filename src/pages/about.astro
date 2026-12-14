@@ -2,6 +2,7 @@
 import TabLayout from '../layouts/TabLayout.astro';
 import Card from '../components/ui/Card.astro';
 import InfoCard from '../components/ui/InfoCard.astro';
+import CvButton from '../components/ui/CvButton.astro';
 import { ABOUT } from '../data/about';
 import { backgroundImage } from '../lib/assets';
 import { ageOn } from '../lib/dates';
@@ -30,6 +31,7 @@ const profileBackground = await backgroundImage(ABOUT.profile.background, 'profi
       <p class="name">{ABOUT.profile.name}</p>
       <p class="age">{age} years old</p>
       <p class="age">{ABOUT.profile.location}</p>
+      <CvButton class="cv" />
     </Card>
     <Card class="box focus">
       <p>{ABOUT.focus.title}</p>
@@ -143,6 +145,8 @@ const profileBackground = await backgroundImage(ABOUT.profile.background, 'profi
       background-repeat: no-repeat, no-repeat;
       position: relative;
       box-shadow: var(--shadow-inset);
+      display: flex;
+      flex-direction: column;
 
       @include mobile {
         height: 25em;
@@ -160,6 +164,13 @@ const profileBackground = await backgroundImage(ABOUT.profile.background, 'profi
       .age {
         text-align: end;
         margin: 0;
+        position: relative;
+        z-index: 1;
+      }
+
+      .cv {
+        margin-top: auto;
+        align-self: flex-end;
         position: relative;
         z-index: 1;
       }
