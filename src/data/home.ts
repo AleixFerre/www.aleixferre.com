@@ -20,7 +20,7 @@ export const HOME: {
 } = {
   featured: [
     { id: 'yuukogames' },
-    { id: '24h-antes-del-apocalipsis' },
+    { id: 'nook-and-cranny' },
     { id: 'projects-hub' },
     { id: 'threefold', size: 'large' },
     { id: 'the-forbidden-door', size: 'large' },

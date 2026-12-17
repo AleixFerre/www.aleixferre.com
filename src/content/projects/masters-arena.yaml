@@ -1,7 +1,8 @@
-order: 8
+order: 9
 name: Masters Arena
 description: A multiplayer online battle arena game that pits players against each other in strategic combat.
 url: https://aleixferre.itch.io/masters-arena
+highlight: true
 report:
   href: /assets/projects/masters-arena/tfg.pdf
   label: Project Report

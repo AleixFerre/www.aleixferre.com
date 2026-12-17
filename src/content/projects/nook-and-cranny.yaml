@@ -1,0 +1,33 @@
+order: 1
+name: Nook & Cranny
+description: 'A cosy hidden object game set in little 3D rooms. Turn each diorama around, open the drawers and peek into the corners: what you are looking for is in there, just not always in plain sight. 100 levels in ten places, an endless mode after them, and no timer.'
+url: https://aleixferre.itch.io/nook-and-cranny
+report:
+  href: https://www.yuukogames.com/games/nook-and-cranny
+  label: Website
+highlight: true
+logo: ../../assets/projects/nook-and-cranny/nook-and-cranny.webp
+background: ../../assets/projects/nook-and-cranny/nook-and-cranny_bg.webp
+screenshots:
+  - ../../assets/projects/nook-and-cranny/nook-and-cranny-1.webp
+  - ../../assets/projects/nook-and-cranny/nook-and-cranny-2.webp
+  - ../../assets/projects/nook-and-cranny/nook-and-cranny-3.webp
+  - ../../assets/projects/nook-and-cranny/nook-and-cranny-4.webp
+details:
+  Main Focus: Design and Development of a complete 3D Hidden Object Game.
+  Notable Features: Three ways to search (classic list, out of place and clues), 100 levels in ten places, an endless mode with the same levels for everyone, a room to decorate, a character to dress up, pets and an album with 137 objects.
+  Accessibility: Extra large text, colour blindness modes, reduced motion and optional vibration.
+  Platforms: Itch.io, Android, Web Browser.
+  Languages: English, Spanish and Catalan.
+  Technologies Used: Unity, C#, Blender, Git.
+  Challenges Faced: Hiding objects in rooms that can be seen from every side, so that they are never in plain sight but always fair to find.
+goodForYouIf:
+  - You like hidden object games with no rush and no timer.
+  - You enjoy turning little 3D scenes around and looking at every corner.
+  - You want a game with no ads and no real-money purchases.
+whatILearned:
+  - How to generate endless levels from their number, the same on every device.
+  - How to ship one Unity project on both Android and the web.
+  - How to build accessibility options into a game from its first version.
+startedAt: 2026-12-12
+finishedAt: 2026-12-17
