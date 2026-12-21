@@ -1,0 +1,34 @@
+order: 1
+name: Matte Studio
+description: 'A free Windows app that puts you inside a live, animated 3D scene in your video calls. It cuts you out of your webcam on your own computer, relights you to match the scene, and shows up as a webcam called "Matte Studio Camera" that you can pick in Teams, Zoom, Meet, Discord or OBS.'
+url: https://aleixferre.itch.io/matte-studio
+report:
+  href: https://github.com/AleixFerre/MatteStudio
+  label: Source Code
+highlight: true
+logo: ../../assets/projects/matte-studio/matte-studio.webp
+background: ../../assets/projects/matte-studio/matte-studio_bg.webp
+screenshots:
+  - ../../assets/projects/matte-studio/matte-studio-1.webp
+  - ../../assets/projects/matte-studio/matte-studio-2.webp
+  - ../../assets/projects/matte-studio/matte-studio-3.webp
+  - ../../assets/projects/matte-studio/matte-studio-4.webp
+  - ../../assets/projects/matte-studio/matte-studio-5.webp
+  - ../../assets/projects/matte-studio/matte-studio-6.webp
+details:
+  Main Focus: Design and Development of a virtual camera app with live, animated 3D backgrounds.
+  Notable Features: Six animated scenes (Aurora Lake, Firefly Forest, Neon City, Floating Islands, Underwater and Cozy Room), a person cutout with a video matting neural network that runs on your graphics card, relighting that matches you to the scene, a virtual camera that works in any video call app, and a scene editor to build your own scenes.
+  Privacy: Your video never leaves your computer. No accounts, no ads and no analytics.
+  Platforms: Windows, Itch.io, GitHub (Linux in beta).
+  Languages: English, Spanish, Portuguese (Brazil) and Simplified Chinese.
+  Technologies Used: Unity, C#, HLSL, Unity Inference Engine, C++ (DirectShow), GitHub Actions, Git.
+  Challenges Faced: Cutting a person out of a webcam cleanly, hair included, in real time on any recent graphics card, and sending the result to other apps as a webcam.
+goodForYouIf:
+  - You spend many hours in video calls and want a background that feels alive.
+  - You want a virtual background that runs on your computer, with no account and no subscription.
+  - You like cosy, atmospheric 3D scenes.
+whatILearned:
+  - How to run a video matting neural network on the GPU inside Unity, every frame.
+  - How to build a virtual camera that other apps on Windows can use like a webcam.
+  - How to build and publish every version automatically from GitHub Actions to GitHub and itch.io.
+startedAt: 2026-12-18

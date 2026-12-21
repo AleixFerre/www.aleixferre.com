@@ -1,4 +1,4 @@
-order: 4
+order: 5
 name: Projects Hub
 description: 'A single home for all my web experiments, tools and toys, all playable in the browser. From p5.js simulations like the Lorenz Attractor, the Three Body Problem or a sand simulator, to full apps like a Gantt chart editor, a real-time multiplayer song guessing game and my Advent of Code visualizer.'
 url: https://projects.aleixferre.com/
