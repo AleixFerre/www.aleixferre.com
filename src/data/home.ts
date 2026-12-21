@@ -23,7 +23,7 @@ export const HOME: {
     { id: 'nook-and-cranny' },
     { id: 'projects-hub' },
     { id: 'threefold', size: 'large' },
-    { id: 'the-forbidden-door', size: 'large' },
+    { id: 'matte-studio', size: 'large' },
   ],
   experience: [
     { label: 'Indie Games', since: new Date('2017-01-01') },
