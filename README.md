@@ -21,7 +21,6 @@ The site is built with [Astro](https://astro.build) as fully static pages, with 
 | `bun run format:check` | Report files that Prettier would change, without writing them |
 | `bun run lint` | Lint TypeScript and Astro files with ESLint |
 | `bun run test` | Run the Vitest unit tests (`src/**/*.test.ts`) once |
-| `bun run deploy` | Build the site and publish `dist/` to the `gh-pages` branch (see [Deployment](#deployment)) |
 
 ## Project structure
 
@@ -47,43 +46,20 @@ The site is built with [Astro](https://astro.build) as fully static pages, with 
 
 ## Deployment
 
-GitHub Pages serves the `gh-pages` branch with the custom domain `www.aleixferre.com`. Deploying is always a manual command; nothing deploys automatically.
+GitHub Pages publishes the site from GitHub Actions (Settings > Pages > Source: GitHub Actions), with the custom domain `www.aleixferre.com` set in those settings.
 
-`bun run deploy` runs `bun run build` and publishes `dist/` to `gh-pages` with the [`gh-pages`](https://github.com/tschaub/gh-pages) package. Dotfiles are included, so `CNAME` (custom domain) and `.nojekyll` (needed for the `_astro/` folder) reach the branch. Each deploy adds a commit, so earlier builds stay in the branch history.
+Every push to `main` deploys the site: the [Deploy workflow](.github/workflows/deploy.yml) checks the code, builds it, uploads `dist/` and publishes it with [`actions/deploy-pages`](https://github.com/actions/deploy-pages), which waits until the site is live. If a check fails, nothing is published and the site stays as it was. Pull requests run the same checks without publishing.
 
-### Regular deploy
-
-From an up-to-date `main`:
-
-```sh
-git checkout main
-git pull
-bun install
-bun run deploy
-```
-
-### One-time cutover from Angular
-
-Before the first Astro deploy, tag the current Angular build as the rollback point:
-
-```sh
-git fetch origin gh-pages
-git tag pre-astro origin/gh-pages
-git push origin pre-astro
-```
-
-Then:
-
-1. From an up-to-date `main`: `bun install && bun run deploy`.
-2. GitHub > Settings > Pages: check the source is still "Deploy from a branch", `gh-pages`, `/ (root)`, and the custom domain is still `www.aleixferre.com` with "Enforce HTTPS" on.
+To deploy again without changes, use GitHub > Actions > Deploy > Run workflow. The `github-pages` environment only accepts deployments from `main`.
 
 ### Rollback
 
-> [!WARNING]
-> This force-pushes and overwrites the `gh-pages` branch. Any deploy made after the `pre-astro` tag disappears from the branch.
+Revert the change on `main` (GitHub > the pull request > Revert). That push deploys the previous version.
 
-```sh
-git push origin pre-astro:gh-pages --force
-```
+The last Angular build, from before the migration to Astro, is kept in the `pre-astro` tag. To serve it again:
 
-GitHub Pages republishes the Angular build from the restored branch. Afterwards, repeat the Pages settings check from the cutover.
+1. Push it to a branch: `git push origin pre-astro:refs/heads/gh-pages`
+2. In Settings > Environments > `github-pages`, add `gh-pages` to the allowed branches.
+3. In Settings > Pages, set the source to "Deploy from a branch", `gh-pages`, `/ (root)`.
+
+To go back to Astro, set the source to GitHub Actions again, run the Deploy workflow and delete the `gh-pages` branch.
