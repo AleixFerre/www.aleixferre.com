@@ -10,14 +10,12 @@ screenshots:
   - ../../assets/projects/fia/fia-2.webp
   - ../../assets/projects/fia/fia-3.webp
   - ../../assets/projects/fia/fia-4.webp
-  - ../../assets/projects/fia/fia-5.webp
-  - ../../assets/projects/fia/fia-6.webp
 details:
   Main Focus: Design and Development of a complete first-person exploration and puzzle game.
   Notable Features: Four islands with their own puzzle (roots, water, wind and ice), a deer that waits for you and shows the way, a journey back that changes the islands you already know, hidden seeds with the voices of the people who lived there, and no text that tells you the answer.
   Accessibility: Keyboard keys you can change, controller support and optional camera sway.
   Platforms: Windows, Itch.io (coming soon).
-  Languages: Spanish.
+  Languages: Several languages at release.
   Technologies Used: Unity (URP), C#, HLSL, Blender, Python, Git.
   Challenges Faced: Guiding the player only with light, movement, sound and a deer, and making sure that no mistake ever leaves a puzzle without a way out.
 goodForYouIf:
