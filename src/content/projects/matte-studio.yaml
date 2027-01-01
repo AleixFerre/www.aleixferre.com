@@ -1,11 +1,10 @@
-order: 1
+order: 2
 name: Matte Studio
 description: 'A free Windows app that puts you inside a live, animated 3D scene in your video calls. It cuts you out of your webcam on your own computer, relights you to match the scene, and shows up as a webcam called "Matte Studio Camera" that you can pick in Teams, Zoom, Meet, Discord or OBS.'
 url: https://aleixferre.itch.io/matte-studio
 report:
   href: https://github.com/AleixFerre/MatteStudio
   label: Source Code
-highlight: true
 logo: ../../assets/projects/matte-studio/matte-studio.webp
 background: ../../assets/projects/matte-studio/matte-studio_bg.webp
 screenshots:
