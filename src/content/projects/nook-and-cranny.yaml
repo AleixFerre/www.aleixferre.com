@@ -1,11 +1,10 @@
-order: 2
+order: 3
 name: Nook & Cranny
 description: 'A cosy hidden object game set in little 3D rooms. Turn each diorama around, open the drawers and peek into the corners: what you are looking for is in there, just not always in plain sight. 100 levels in ten places, an endless mode after them, and no timer.'
 url: https://aleixferre.itch.io/nook-and-cranny
 report:
   href: https://www.yuukogames.com/games/nook-and-cranny
   label: Website
-highlight: true
 logo: ../../assets/projects/nook-and-cranny/nook-and-cranny.webp
 background: ../../assets/projects/nook-and-cranny/nook-and-cranny_bg.webp
 screenshots:

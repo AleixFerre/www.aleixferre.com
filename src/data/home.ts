@@ -22,7 +22,7 @@ export const HOME: {
     { id: 'yuukogames' },
     { id: 'nook-and-cranny' },
     { id: 'projects-hub' },
-    { id: 'threefold', size: 'large' },
+    { id: 'fia', size: 'large' },
     { id: 'matte-studio', size: 'large' },
   ],
   experience: [
